@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Travel Form</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <action>
+        <label for="fullname">Full Name:</label>
+        <input type="text" id="fullname" placeholder="Enter Your Fullname" required title="full name is required">
+
+    <br><br>
+   <label for="destination">Destination:</label>
+   <select>
+    <option value="">Select destination</option>
+    <option value="biratnagar">Biratnagar</option>
+    <option value="bhairahwa">Bhairahwa</option>
+    <option value="lukla">Lukla</option>
+    <option value="bharatpur">Bharatpur</option>
+   </select>
+  <br><br>
+  <label for="departuredate">Departure Date:</label>
+        <input type="date" id="departuredate" name="departuredate">
+
+    <br><br>
+     <label for="returndate">Return Date:</label>
+        <input type="date" id="returndate" name="returndate" required>
+
+    <br><br>
+      <label for="passportNumber">Passport No:</label>
+             <input type="text" id="passportNumber" name="passportNumber" required>
+    <br><br>
+      <label>Seat preferences</label><br>
+      <label><input type="radio" name="seat preference" value="window" required>Window</label>
+      <label><input type="radio" name="seat preference" value="aisle" required>Aisle</label>
+    <label><input type="radio" name="seat preference" value="middle row" required>Middle Row</label>
+
+<br><br><br>
+      <label>
+        Extra Services
+      </label><br>
+      <label><input type="checkbox" name="extras" value="meal"> In-flight Meal</label><br>
+      <label><input type="checkbox" name="extras" value="wifi"> Wi-Fi Access</label><br>
+      <label><input type="checkbox" name="extras" value="luggage"> Extra Luggage</label><br>
+<br>
+
+  <button type="submit">Submit</button>
+    </action>
+</body>
+</html>
